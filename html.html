@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.box1, .box2 {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+}
+
+.box1 {
+  top: 40px;
+  left: 40px;
+  background: lightblue;
+  z-index: 1; /* Behind */
+}
+
+.box2 {
+  top: 70px;
+  left: 70px;
+  background: #fff;
+  z-index: 2; /* In front */
+}
+</style>
+</head>
+<body>
+<div class="box1">Box 1</div>
+<div class="box2">Box 2</div>
+</body>
+</html>
