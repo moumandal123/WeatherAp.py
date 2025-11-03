@@ -1,0 +1,14 @@
+CREATE DATABASE IF NOT EXISTS weather_app01;
+
+USE weather_app01;
+
+CREATE TABLE IF NOT EXISTS searched_cities (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    city_name VARCHAR(100) NOT NULL,
+    weather VARCHAR(50),
+    description VARCHAR(255),
+    temperature FLOAT,
+    humidity INT,
+    user_note TEXT,
+    search_time TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
